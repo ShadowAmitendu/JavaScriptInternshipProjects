@@ -1,0 +1,27 @@
+.navbar {
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #222222;
+    color: #FFFFFF;
+    padding: 20px 10px;
+}
+
+.navbar-list {
+    display: flex;
+    gap: 20px;
+}
+
+.navbar-list li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
+.pointer {
+    cursor: pointer;
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Responsive Sidebar Toggle</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+	<!-- Overlay -->
+	<div id="overlay" class="overlay hidden"></div>
+
+	<!-- Sidebar -->
+	<aside class="sidebar hidden" id="sidebar">
+		<button id="close-btn" class="close-btn">×</button>
+		<h2>MenuBar</h2>
+		<ul>
+			<li><a href="../index.html">Home</a></li>
+			<li><a href="#">About</a></li>
+			<li><a href="#">Contact</a></li>
+		</ul>
+	</aside>
+
+	<!-- Main Content -->
+	<main class="main-content">
+		<header>
+			<button id="toggle-btn">☰</button>
+			<h1>Welcome</h1>
+		</header>
+		<section>
+			<p>This is your main content area.</p>
+		</section>
+	</main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

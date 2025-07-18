@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Project 6 - Modal Toggle</title>
+	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="../globalCSS/navbar.css">
+</head>
+<body>
+<!-- Reusable Header Section -->
+<header>
+	<nav class="navbar">
+		<div>
+			<a href="../index.html">Shadow Amitendu - Projects</a>
+		</div>
+		<ul class="navbar-list">
+			<li><a href="index.html">Project - Modal</a></li>
+		</ul>
+
+	</nav>
+</header>
+<div class="modal-btn">
+	<!-- Modal Trigger Button -->
+	<button id="open-modal">Open Modal</button>
+</div>
+
+<!-- Modal Overlay & Box -->
+<div id="modal" class="modal hidden">
+	<div class="modal-content">
+		<span id="close-modal" class="close-button">&times;</span>
+		<h2>Modal Title</h2>
+		<br>
+		<p>This is a simple modal window.</p>
+	</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
