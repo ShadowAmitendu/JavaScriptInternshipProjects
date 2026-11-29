@@ -1,0 +1,35 @@
+.back-to-hub {
+    position: fixed;
+    left: 16px;
+    bottom: 16px;
+    z-index: 800;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    border-radius: 9999px;
+    background: rgba(24, 24, 27, 0.88);
+    color: #fafafa;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1;
+    text-decoration: none;
+    transition: transform 150ms ease, background-color 150ms ease, border-color 150ms ease;
+}
+
+.back-to-hub:hover {
+    background: #18181b;
+    border-color: rgba(255, 255, 255, 0.35);
+    transform: translateY(-1px);
+    color: #ffffff;
+}
+
+.back-to-hub:focus-visible {
+    outline: 2px solid #60a5fa;
+    outline-offset: 2px;
+}

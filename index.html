@@ -1,65 +1,342 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="UTF-8">
-	<title>Home of Shadow Amitendu - Projects List</title>
-	<link rel="stylesheet" href="./css/style.css">
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>JavaScriptInternshipProjects</title>
+	<link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link
+		href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap"
+		rel="stylesheet"
+	/>
+	<link rel="stylesheet" href="./css/style.css" />
+	<script src="https://unpkg.com/lucide@latest"></script>
+	<script>
+		(function () {
+			try {
+				var stored = localStorage.getItem("theme");
+				var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+				if (stored === "dark" || (!stored && prefersDark)) {
+					document.documentElement.classList.add("dark");
+				}
+			} catch (e) {}
+		})();
+	</script>
 </head>
 <body>
-<div class="container">
-	<h1>Projects By Shadow Amitendu</h1>
+	<div class="container">
+		<header class="page-header">
+			<div class="header-left">
+				<h1 class="page-title">JavaScriptInternshipProjects</h1>
+				<p class="page-description">9 vanilla HTML, CSS &amp; JavaScript mini-projects</p>
+			</div>
+			<button type="button" id="theme-toggle" class="btn btn-ghost" aria-label="Toggle theme">
+				<i data-lucide="moon" id="theme-icon" aria-hidden="true"></i>
+				<span id="theme-label">Dark</span>
+			</button>
+		</header>
 
-	<div class="item-list">
-		<a href="./Project_1/index.html">
-        <span>
-          <b>Project 1</b>: Color Generator
-        </span>
-		</a>
+		<section class="toolbar" aria-label="Filter projects">
+			<div class="search-wrap">
+				<i data-lucide="search" class="search-icon" aria-hidden="true"></i>
+				<input
+					type="search"
+					id="project-search"
+					class="input"
+					placeholder="Filter projects by title, topic, or folder..."
+					aria-label="Filter projects"
+				/>
+			</div>
+			<div class="toolbar-right">
+				<div class="tabs-list" role="tablist" aria-label="Category filter">
+					<button type="button" class="tab-trigger" role="tab" data-cat="all" aria-selected="true">All</button>
+					<button type="button" class="tab-trigger" role="tab" data-cat="DOM & Events" aria-selected="false">DOM &amp; Events</button>
+					<button type="button" class="tab-trigger" role="tab" data-cat="UI Components" aria-selected="false">UI Components</button>
+					<button type="button" class="tab-trigger" role="tab" data-cat="Data & Media" aria-selected="false">Data &amp; Media</button>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" aria-label="Projects">
+			<div class="section-header">
+				<h2 class="section-title">
+					<i data-lucide="folder-git-2" class="section-icon" aria-hidden="true"></i>
+					<span>Projects Directory</span>
+					<span class="badge badge-outline mono" id="visible-count">9 / 9</span>
+				</h2>
+			</div>
+
+			<div id="projects-grid" class="grid">
+				<article class="card" data-cat="DOM & Events" data-tags="project 1 color generator hex rgb random">
+					<div>
+						<div class="card-meta">
+							<span class="badge badge-default mono">Project 01</span>
+							<span class="badge badge-secondary">DOM &amp; Events</span>
+						</div>
+						<div class="card-title-row">
+							<span class="card-icon" aria-hidden="true"><i data-lucide="palette"></i></span>
+							<h3 class="card-title">Color Generator</h3>
+						</div>
+						<p class="card-description">Generate web-safe named colors, HEX, and RGB background colors with simple and complex modes.</p>
+					</div>
+					<div class="card-footer">
+						<span class="cmd-pill">./Project_1/index.html</span>
+						<a class="btn btn-outline btn-sm" href="./Project_1/index.html">
+							<span>Open</span>
+							<i data-lucide="arrow-up-right" aria-hidden="true"></i>
+						</a>
+					</div>
+				</article>
+
+				<article class="card" data-cat="DOM & Events" data-tags="project 2 counter decrease reset increase">
+					<div>
+						<div class="card-meta">
+							<span class="badge badge-default mono">Project 02</span>
+							<span class="badge badge-secondary">DOM &amp; Events</span>
+						</div>
+						<div class="card-title-row">
+							<span class="card-icon" aria-hidden="true"><i data-lucide="hash"></i></span>
+							<h3 class="card-title">Counter</h3>
+						</div>
+						<p class="card-description">Interactive numeric counter with Decrease, Reset, and Increase controls.</p>
+					</div>
+					<div class="card-footer">
+						<span class="cmd-pill">./Project_2/index.html</span>
+						<a class="btn btn-outline btn-sm" href="./Project_2/index.html">
+							<span>Open</span>
+							<i data-lucide="arrow-up-right" aria-hidden="true"></i>
+						</a>
+					</div>
+				</article>
+
+				<article class="card" data-cat="Data & Media" data-tags="project 3 review carousel testimonial">
+					<div>
+						<div class="card-meta">
+							<span class="badge badge-default mono">Project 03</span>
+							<span class="badge badge-secondary">Data &amp; Media</span>
+						</div>
+						<div class="card-title-row">
+							<span class="card-icon" aria-hidden="true"><i data-lucide="message-square-quote"></i></span>
+							<h3 class="card-title">Review Showcase</h3>
+						</div>
+						<p class="card-description">Interactive user review carousel with previous, next, and random review buttons.</p>
+					</div>
+					<div class="card-footer">
+						<span class="cmd-pill">./Project_3/index.html</span>
+						<a class="btn btn-outline btn-sm" href="./Project_3/index.html">
+							<span>Open</span>
+							<i data-lucide="arrow-up-right" aria-hidden="true"></i>
+						</a>
+					</div>
+				</article>
+
+				<article class="card" data-cat="UI Components" data-tags="project 4 navbar toggle responsive menu">
+					<div>
+						<div class="card-meta">
+							<span class="badge badge-default mono">Project 04</span>
+							<span class="badge badge-secondary">UI Components</span>
+						</div>
+						<div class="card-title-row">
+							<span class="card-icon" aria-hidden="true"><i data-lucide="menu"></i></span>
+							<h3 class="card-title">NavBar Toggle</h3>
+						</div>
+						<p class="card-description">Responsive header navigation bar with hamburger menu toggling on smaller viewports.</p>
+					</div>
+					<div class="card-footer">
+						<span class="cmd-pill">./Project_4/index.html</span>
+						<a class="btn btn-outline btn-sm" href="./Project_4/index.html">
+							<span>Open</span>
+							<i data-lucide="arrow-up-right" aria-hidden="true"></i>
+						</a>
+					</div>
+				</article>
+
+				<article class="card" data-cat="UI Components" data-tags="project 5 sidebar drawer overlay">
+					<div>
+						<div class="card-meta">
+							<span class="badge badge-default mono">Project 05</span>
+							<span class="badge badge-secondary">UI Components</span>
+						</div>
+						<div class="card-title-row">
+							<span class="card-icon" aria-hidden="true"><i data-lucide="panel-left"></i></span>
+							<h3 class="card-title">Sidebar Toggle</h3>
+						</div>
+						<p class="card-description">Slide-in navigation drawer with dimmed backdrop overlay and close button.</p>
+					</div>
+					<div class="card-footer">
+						<span class="cmd-pill">./Project_5/index.html</span>
+						<a class="btn btn-outline btn-sm" href="./Project_5/index.html">
+							<span>Open</span>
+							<i data-lucide="arrow-up-right" aria-hidden="true"></i>
+						</a>
+					</div>
+				</article>
+
+				<article class="card" data-cat="UI Components" data-tags="project 6 modal dialog popup">
+					<div>
+						<div class="card-meta">
+							<span class="badge badge-default mono">Project 06</span>
+							<span class="badge badge-secondary">UI Components</span>
+						</div>
+						<div class="card-title-row">
+							<span class="card-icon" aria-hidden="true"><i data-lucide="app-window"></i></span>
+							<h3 class="card-title">Modal</h3>
+						</div>
+						<p class="card-description">Centered modal overlay triggered from a button with backdrop and close controls.</p>
+					</div>
+					<div class="card-footer">
+						<span class="cmd-pill">./Project_6/index.html</span>
+						<a class="btn btn-outline btn-sm" href="./Project_6/index.html">
+							<span>Open</span>
+							<i data-lucide="arrow-up-right" aria-hidden="true"></i>
+						</a>
+					</div>
+				</article>
+
+				<article class="card" data-cat="UI Components" data-tags="project 7 faq accordion collapse expand">
+					<div>
+						<div class="card-meta">
+							<span class="badge badge-default mono">Project 07</span>
+							<span class="badge badge-secondary">UI Components</span>
+						</div>
+						<div class="card-title-row">
+							<span class="card-icon" aria-hidden="true"><i data-lucide="help-circle"></i></span>
+							<h3 class="card-title">FAQ Accordions</h3>
+						</div>
+						<p class="card-description">Expandable single-open FAQ accordion cards with smooth height transitions.</p>
+					</div>
+					<div class="card-footer">
+						<span class="cmd-pill">./Project_7/index.html</span>
+						<a class="btn btn-outline btn-sm" href="./Project_7/index.html">
+							<span>Open</span>
+							<i data-lucide="arrow-up-right" aria-hidden="true"></i>
+						</a>
+					</div>
+				</article>
+
+				<article class="card" data-cat="Data & Media" data-tags="project 8 menu filter restaurant items">
+					<div>
+						<div class="card-meta">
+							<span class="badge badge-default mono">Project 08</span>
+							<span class="badge badge-secondary">Data &amp; Media</span>
+						</div>
+						<div class="card-title-row">
+							<span class="card-icon" aria-hidden="true"><i data-lucide="utensils"></i></span>
+							<h3 class="card-title">Menu Filter</h3>
+						</div>
+						<p class="card-description">Filterable restaurant menu items across All, Breakfast, Lunch, and Shakes.</p>
+					</div>
+					<div class="card-footer">
+						<span class="cmd-pill">./Project_8/index.html</span>
+						<a class="btn btn-outline btn-sm" href="./Project_8/index.html">
+							<span>Open</span>
+							<i data-lucide="arrow-up-right" aria-hidden="true"></i>
+						</a>
+					</div>
+				</article>
+
+				<article class="card" data-cat="Data & Media" data-tags="project 9 background video in progress">
+					<div>
+						<div class="card-meta">
+							<span class="badge badge-default mono">Project 09</span>
+							<span class="badge badge-outline">In Progress</span>
+						</div>
+						<div class="card-title-row">
+							<span class="card-icon" aria-hidden="true"><i data-lucide="video"></i></span>
+							<h3 class="card-title">Background Video</h3>
+						</div>
+						<p class="card-description">Background video play project stub (in progress).</p>
+					</div>
+					<div class="card-footer">
+						<span class="cmd-pill">./Project_9/index.html</span>
+						<a class="btn btn-outline btn-sm" href="./Project_9/index.html">
+							<span>Open</span>
+							<i data-lucide="arrow-up-right" aria-hidden="true"></i>
+						</a>
+					</div>
+				</article>
+			</div>
+
+			<div id="empty-state" class="empty-state hidden">
+				<i data-lucide="inbox" aria-hidden="true"></i>
+				<p>No projects match your current search or category filter.</p>
+			</div>
+		</section>
+
+		<footer class="page-footer">
+			<span class="mono">ShadowAmitendu · MIT License</span>
+			<div class="footer-links">
+				<a class="footer-link" href="./README.md">
+					<i data-lucide="file-text" aria-hidden="true"></i>
+					<span>README</span>
+				</a>
+				<a class="footer-link" href="https://github.com/ShadowAmitendu/JavaScriptInternshipProjects" target="_blank" rel="noopener noreferrer">
+					<i data-lucide="github" aria-hidden="true"></i>
+					<span>GitHub</span>
+				</a>
+			</div>
+		</footer>
 	</div>
 
-	<div class="item-list">
-		<a href="./Project_2/index.html">
-        <span>
-          <b>Project 2</b>: Counter
-        </span>
-		</a>
-	</div>
+	<script>
+		(function () {
+			var searchEl = document.getElementById("project-search");
+			var cards = Array.from(document.querySelectorAll("#projects-grid .card"));
+			var tabs = Array.from(document.querySelectorAll(".tab-trigger"));
+			var emptyEl = document.getElementById("empty-state");
+			var countEl = document.getElementById("visible-count");
+			var themeBtn = document.getElementById("theme-toggle");
+			var themeLabel = document.getElementById("theme-label");
+			var activeCat = "all";
 
-	<div class="item-list">
-		<a href="./Project_3/index.html">
-        <span><b>Project 3</b>: Review</span>
-		</a>
-	</div>
-	<div class="item-list">
-		<a href="./Project_4/index.html">
-			<span><b>Project 4</b>: NavBar Toggle</span>
-		</a>
-	</div>
-	<div class="item-list">
-		<a href="./Project_5/index.html">
-			<span><b>Project 5</b>: Sidebar Toggle</span>
-		</a>
-	</div>
-	<div class="item-list">
-		<a href="./Project_6/index.html">
-			<span><b>Project 6</b>: Modal</span>
-		</a>
-	</div>
-	<div class="item-list">
-		<a href="./Project_7/index.html">
-			<span><b>Project 7</b>: FAQ Accordions</span>
-		</a>
-	</div>
-	<div class="item-list">
-		<a href="./Project_8/index.html">
-			<span><b>Project 8</b>: MENU FILTER</span>
-		</a>
-	</div>
-	<div class="item-list">
-		<a href="./Project_9/index.html">
-			<span><b>Project 9</b>: IN PROGRSSS</span>
-		</a>
-	</div>
-</div>
+			function applyFilter() {
+				var q = (searchEl.value || "").trim().toLowerCase();
+				var shown = 0;
+				cards.forEach(function (card) {
+					var cat = card.getAttribute("data-cat");
+					var text = (card.textContent + " " + (card.getAttribute("data-tags") || "")).toLowerCase();
+					var match = (activeCat === "all" || cat === activeCat) && (!q || text.indexOf(q) !== -1);
+					card.style.display = match ? "" : "none";
+					if (match) shown++;
+				});
+				countEl.textContent = shown + " / " + cards.length;
+				emptyEl.classList.toggle("hidden", shown > 0);
+			}
+
+			tabs.forEach(function (tab) {
+				tab.addEventListener("click", function () {
+					activeCat = tab.getAttribute("data-cat");
+					tabs.forEach(function (t) {
+						t.setAttribute("aria-selected", String(t === tab));
+					});
+					applyFilter();
+				});
+			});
+
+			searchEl.addEventListener("input", applyFilter);
+
+			function syncThemeUI() {
+				var dark = document.documentElement.classList.contains("dark");
+				themeLabel.textContent = dark ? "Light" : "Dark";
+				var iconEl = document.getElementById("theme-icon");
+				if (iconEl) {
+					iconEl.setAttribute("data-lucide", dark ? "sun" : "moon");
+				}
+				if (window.lucide && typeof window.lucide.createIcons === "function") {
+					window.lucide.createIcons();
+				}
+			}
+
+			themeBtn.addEventListener("click", function () {
+				var isDark = document.documentElement.classList.toggle("dark");
+				try { localStorage.setItem("theme", isDark ? "dark" : "light"); } catch (e) {}
+				syncThemeUI();
+			});
+
+			syncThemeUI();
+		})();
+	</script>
 </body>
 </html>
